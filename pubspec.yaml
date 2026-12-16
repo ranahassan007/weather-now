@@ -1,0 +1,58 @@
+name: weather_now
+description: "Weather Now — location, Open-Meteo API, JSON parsing, loading and error screens."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.4.0
+  geolocator: ^14.0.1
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+  flutter_native_splash: ^2.4.6
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/logo.png
+    - assets/branding/app_icon.png
+    - assets/branding/splash.png
+    - assets/branding/splash_icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: assets/branding/app_icon.png
+  adaptive_icon_background: "#0EA5E9"
+  adaptive_icon_foreground: assets/branding/app_icon_foreground.png
+  web:
+    generate: true
+    image_path: assets/branding/app_icon.png
+    background_color: "#0EA5E9"
+    theme_color: "#0EA5E9"
+
+flutter_native_splash:
+  color: "#0EA5E9"
+  image: assets/branding/splash_icon.png
+  branding: assets/branding/logo.png
+  branding_mode: bottom
+  android_12:
+    color: "#0EA5E9"
+    image: assets/branding/splash_icon.png
+    icon_background_color: "#0EA5E9"
+  ios: true
+  web: true
+  android: true
